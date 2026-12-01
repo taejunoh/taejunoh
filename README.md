@@ -58,7 +58,7 @@ Web: `React 18` `Vite` `Supabase` `Stripe` `Vercel` · Mobile: `React Native` `E
 ---
 
 **[Needlbar](https://github.com/taejunoh/needlbar)** · *AI coding usage monitor for macOS*
-> A menu-bar monitor for Claude Code, Codex, and Cursor: locally aggregated tokens and estimated cost next to each provider's quota and reset window, a system monitor for CPU, memory, disk, network, and battery in the same popover, and a home widget. Local-first, with no account, backend, or telemetry. Rust does the session parsing behind a Swift UI. v0.3.9 is signed and notarized for macOS 14+ on Apple Silicon; install with `brew install --cask taejunoh/tap/needlbar` or download the zip. Code is public.
+> A menu-bar monitor for Claude Code, Codex, and Cursor: locally aggregated tokens and estimated cost next to each provider's quota and reset window, a system monitor for CPU, memory, disk, network, and battery in the same popover, and a home widget. Local-first, with no account, backend, or telemetry, and it reads no Claude credentials: Claude quota comes from the usage report of the Claude Code you installed, with automatic checks off until you turn them on. Rust does the session parsing behind a Swift UI. v0.3.15 is signed and notarized for macOS 14+ on Apple Silicon; install with `brew install --cask taejunoh/tap/needlbar` or download the zip. Code is public.
 
 `Swift` `SwiftUI` `Rust` `macOS 14+`
 
