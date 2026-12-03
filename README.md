@@ -9,7 +9,7 @@ I build apps for iOS, Android, macOS, and the web, and write about what I learn 
 ## 🚀 Released
 
 **[GoLightWeight](https://golightweight.app)** · *Offline-first workout tracker*
-> My alarm goes off at 4:20 a.m. and I am at the gym by 5:00. I tried a lot of fitness apps and none of them felt like mine, so I built one for intermediate to advanced lifters: 449 exercises, every one illustrated and 445 animated, 23 programs, PR detection, analytics, an Apple Watch companion, Apple Health, and cloud sync that works offline first. Recent releases added a community feed, heart rate on the wrist, and editing a saved workout without breaking records. English and Korean. iOS is on the [App Store](https://apps.apple.com/app/id6781628893); Android is on [Google Play](https://play.google.com/store/apps/details?id=com.golightweight.app).
+> My alarm goes off at 4:20 a.m. and I am at the gym by 5:00. I tried a lot of fitness apps and none of them felt like mine, so I built one for intermediate to advanced lifters: 469 exercises, every one illustrated and 465 animated, 26 programs, PR detection, analytics, an Apple Watch companion, Apple Health, and cloud sync that works offline first. Recent releases added a program generator for home and dumbbell training, a monthly report that reads like a story, and share links for routines. English and Korean. iOS is on the [App Store](https://apps.apple.com/app/id6781628893); Android is on [Google Play](https://play.google.com/store/apps/details?id=com.golightweight.app).
 
 `React Native` `Expo` `TypeScript` `WatermelonDB` `Supabase` `RevenueCat` `SwiftUI` `Next.js`
 
@@ -25,23 +25,23 @@ I build apps for iOS, Android, macOS, and the web, and write about what I learn 
 ---
 
 **[DoEveryday](https://doeveryday.app)** · *Habit tracker: web, iOS, Android, browser extension*
-> I like having a routine and wanted a calm place to log it. One tap a day, a year heatmap, a habit-strength score that survives a missed day, rest days, a monthly report, and home-screen widgets on both phones. A "don't miss twice" push nudges you before a streak breaks. iOS on the [App Store](https://apps.apple.com/app/id6762887548), Android on [Google Play](https://play.google.com/store/apps/details?id=app.doeveryday), and a new-tab extension on [Chrome](https://chromewebstore.google.com/detail/doeveryday-%E2%80%94-build-habits/lfnjhojafagecmadibalpecnfhlobkkp), [Edge](https://microsoftedge.microsoft.com/addons/detail/doeveryday-%E2%80%94-build-habits/gfanlklnofdjgkmgjbjjmhoclekiachh), [Firefox](https://addons.mozilla.org/firefox/addon/doeveryday-habit-tracker/), and Safari. English and Korean.
+> I like having a routine and wanted a calm place to log it. One tap a day, a year heatmap, a habit-strength score that survives a missed day, rest days, a monthly report you can share as a card, and home-screen widgets on both phones. A "don't miss twice" push nudges you before a streak breaks. iOS on the [App Store](https://apps.apple.com/app/id6762887548), Android on [Google Play](https://play.google.com/store/apps/details?id=app.doeveryday), and a new-tab extension on [Chrome](https://chromewebstore.google.com/detail/doeveryday-%E2%80%94-build-habits/lfnjhojafagecmadibalpecnfhlobkkp), [Edge](https://microsoftedge.microsoft.com/addons/detail/doeveryday-%E2%80%94-build-habits/gfanlklnofdjgkmgjbjjmhoclekiachh), [Firefox](https://addons.mozilla.org/firefox/addon/doeveryday-habit-tracker/), and Safari. English and Korean.
 
 Web: `React 18` `Vite` `Supabase` `Stripe` `Vercel` · Mobile: `React Native` `Expo` `Zustand` `RevenueCat` `WidgetKit`
 
 ---
 
 **[Great Whiskey Narrative](https://greatwhiskeynarrative.com)** · *Whisky label scanner + library*
-> A shelf of unfamiliar labels tells you nothing about taste, origin, or whether the price is fair. Point the camera at a label and get the distillery, region, tasting notes, and typical price, then keep a record of what you have poured. The library is live on the web at 1,078 bottles, every one illustrated, with food pairings and a Whisky 101 guide; bottles the scanner does not know yet go into a request queue. The iOS app is on TestFlight with Sign in with Apple, collection backup, a Journey tab of badges and ranks, an App Attest-gated API, and a catalogue that updates over the air.
+> A shelf of unfamiliar labels tells you nothing about taste, origin, or whether the price is fair. Point the camera at a label and get the distillery, region, tasting notes, and typical price, then keep a record of what you have poured. The library is live on the web at 1,088 bottles, every one illustrated, with food pairings and a Whisky 101 guide; bottles the scanner does not know yet go into a request queue. The iOS app is on TestFlight with Sign in with Apple, collection backup, a Journey tab of badges and ranks, an App Attest-gated API, and a catalogue that updates over the air.
 
 `Astro` `React` `TypeScript` `Expo` `React Native` `Express` `Railway`
 
 ---
 
 **[Seoul Rising](https://apps.apple.com/us/app/seoul-rising/id6822836898)** · *K-pop trends widget for iOS*
-> K-pop news reaches US fans after Korea has already moved on. Seoul Rising watches YouTube channels, Wikipedia pageviews, and Korean entertainment headlines, scores artist momentum, and flags when Korea moves before English-language coverage. A keyless Python pipeline writes one static file every 30 minutes; the iOS app and widget read it, with no server, accounts, or API keys. The app is live on the [App Store](https://apps.apple.com/us/app/seoul-rising/id6822836898). [Code](https://github.com/taejunoh/seoulpulse) is public.
+> K-pop news reaches US fans after Korea has already moved on. Seoul Rising watches YouTube channels, Wikipedia pageviews, and Korean entertainment headlines, scores artist momentum, and flags when Korea moves before English-language coverage. A keyless Python pipeline writes the rankings to one static file every 30 minutes, and the iOS app and widget read it without an account. Optional reminders for one artist's releases run through a small Cloudflare service. The app is live on the [App Store](https://apps.apple.com/us/app/seoul-rising/id6822836898).
 
-`Python` `GitHub Actions` `SwiftUI` `WidgetKit` `iOS 18`
+`Python` `GitHub Actions` `Cloudflare Workers` `SwiftUI` `WidgetKit` `iOS 18`
 
 ---
 
