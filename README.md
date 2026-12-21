@@ -1,26 +1,39 @@
-# Hi, I’m Taejun Oh
+# Hi, I'm Taejun 👋
+
+📍 **New York** | 🛠️ **Software engineer** | 📱 **Three apps on the App Store and Google Play**
 
 I build things I actually want to exist.
 
-I'm a software engineer based in New York. I build products and developer tools across the web, iOS, Android, and macOS, and share what I learn along the way.
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React Native](https://img.shields.io/badge/-React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/-Supabase-1F1F1F?style=flat-square&logo=supabase&logoColor=3FCF8E)
+![Swift](https://img.shields.io/badge/-Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
-[Website](https://taejunoh.com/) · [X](https://x.com/taejunoh_) · [LinkedIn](https://www.linkedin.com/in/taejunoh)
+## Apps
 
-## Selected Products
+- 🏋️ **[GoLightWeight](https://taejunoh.com/projects/golightweight.html)** - log your lifts with no signal, sync later ([App Store](https://apps.apple.com/app/id6781628893), [Google Play](https://play.google.com/store/apps/details?id=com.golightweight.app))
+- 🅿️ **[SpotTrove](https://taejunoh.com/projects/spottrove.html)** - where you can park in New York, and until when ([App Store](https://apps.apple.com/app/id6764669814), [Google Play](https://play.google.com/store/apps/details?id=com.spottrove.app))
+- ✅ **[DoEveryday](https://taejunoh.com/projects/doeveryday.html)** - a calm habit tracker, one tap a day ([App Store](https://apps.apple.com/app/id6762887548), [Google Play](https://play.google.com/store/apps/details?id=app.doeveryday))
+- 🥃 **[Great Whiskey Narrative](https://taejunoh.com/projects/great-whiskey-narrative.html)** - scan a label, get to know the bottle
+- 🎤 **[Seoul Rising](https://taejunoh.com/projects/seoul-rising.html)** - K-pop trends from Korean sources in an iOS widget
+- ⌨️ **[TypeLeague](https://taejunoh.com/projects/typeleague.html)** - one typing test, global and local leaderboards
 
-- **[GoLightWeight](https://taejunoh.com/projects/golightweight.html)** · A workout tracker that records sets and personal records offline and syncs when a connection returns. [App Store](https://apps.apple.com/app/id6781628893) · [Google Play](https://play.google.com/store/apps/details?id=com.golightweight.app)
-- **[SpotTrove](https://taejunoh.com/projects/spottrove.html)** · A New York City parking map that shows which street rules apply when you plan to park, alongside meter and garage prices. [App Store](https://apps.apple.com/app/id6764669814) · [Google Play](https://play.google.com/store/apps/details?id=com.spottrove.app)
-- **[DoEveryday](https://taejunoh.com/projects/doeveryday.html)** · A habit tracker for the web, mobile, and browser new tabs, with a year view and room for rest days. [App Store](https://apps.apple.com/app/id6762887548) · [Google Play](https://play.google.com/store/apps/details?id=app.doeveryday)
+## Tools for coding agents
 
-## Open Source & Developer Tools
+- 🎛️ **[Needlbar](https://github.com/taejunoh/needlbar)** - your AI coding quota in the macOS menu bar
+- 🔋 **[agent-usage-reserve](https://github.com/taejunoh/agent-usage-reserve)** - save some of your plan for scheduled tasks
+- 🔁 **[coding-session-retro](https://github.com/taejunoh/coding-session-retro)** - find out what your agent actually verified
+- 📲 **[parallel-mobile-testing](https://github.com/taejunoh/parallel-mobile-testing)** - test iOS and Android at the same time
+- 📦 **[repo-release-prep](https://github.com/taejunoh/repo-release-prep)** - check a repo before you share it
 
-- **[Needlbar](https://github.com/taejunoh/needlbar)** · A local-first macOS menu bar app for AI coding usage, estimated cost, and quotas.
-- **[Security Scan Hub](https://github.com/taejunoh/security-scan-hub)** · A desktop workbench that runs dependency checks and code scans and brings the findings into one inbox.
-- **[JobTracker](https://github.com/taejunoh/easy-job-application-tracker)** · A job application tracker that runs in your browser, with no account or installation.
-- **Agent skills** · [coding-session-retro](https://github.com/taejunoh/coding-session-retro), [parallel-mobile-testing](https://github.com/taejunoh/parallel-mobile-testing), and [repo-release-prep](https://github.com/taejunoh/repo-release-prep), for coding agents such as Claude Code and Codex.
+## More open source
 
-[View all projects](https://taejunoh.com/)
+- 💼 **[JobTracker](https://github.com/taejunoh/easy-job-application-tracker)** - track job applications in your browser, no account
+- 🛡️ **[Security Scan Hub](https://github.com/taejunoh/security-scan-hub)** - seven security tools, one inbox
 
-## Currently Exploring
+## Connect
 
-AI-assisted software engineering, multi-agent collaboration, local-first software, and making quality and security part of everyday development.
+[Website](https://taejunoh.com/) · [All projects](https://taejunoh.com/projects.html) · [X](https://x.com/taejunoh_) · [LinkedIn](https://www.linkedin.com/in/taejunoh)
