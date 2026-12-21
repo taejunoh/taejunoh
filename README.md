@@ -1,6 +1,6 @@
 <img src="assets/header.svg?v=1" width="100%" alt="Handwritten on notebook paper: I build things I actually want to exist. Below it, small pen sketches of GoLightWeight, SpotTrove, DoEveryday, Great Whiskey Narrative, Seoul Rising and TypeLeague.">
 
-I'm Taejun Oh, a software engineer in New York. Most of these started with something that bugged me or a friend.
+I'm Taejun Oh, a software engineer in New York. I build products and developer tools across the web, iOS, Android and macOS.
 
 ## Apps
 
@@ -20,13 +20,13 @@ I'm Taejun Oh, a software engineer in New York. Most of these started with somet
 
 **[Needlbar](https://github.com/taejunoh/needlbar)** · How much AI coding quota do you have left? It's in the macOS menu bar.
 
-**[coding-session-retro](https://github.com/taejunoh/coding-session-retro)** · What did your coding agent actually verify?
+**[coding-session-retro](https://github.com/taejunoh/coding-session-retro)** · What did your coding agent actually verify? This reviews the session and finds the gaps in testing.
 
-**[repo-release-prep](https://github.com/taejunoh/repo-release-prep)** · Can a new contributor run your project?
+**[repo-release-prep](https://github.com/taejunoh/repo-release-prep)** · Can a new contributor run your project? This rehearses the release on a clean copy.
 
-**[parallel-mobile-testing](https://github.com/taejunoh/parallel-mobile-testing)** · Does your app still work on iPhone and Android, at the same time?
+**[parallel-mobile-testing](https://github.com/taejunoh/parallel-mobile-testing)** · Does the app still work on iPhone and Android? This runs both sets of UI tests at once.
 
-**[agent-usage-reserve](https://github.com/taejunoh/agent-usage-reserve)** · Will your scheduled tasks have any quota left to run?
+**[agent-usage-reserve](https://github.com/taejunoh/agent-usage-reserve)** · Will your scheduled tasks have any quota left? This tells Codex and Claude to stop early and save some.
 
 ## More open source
 
