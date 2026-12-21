@@ -1,6 +1,8 @@
-<img src="assets/header.svg?v=2" width="100%" alt="Handwritten on notebook paper: I build things I actually want to exist. Below it, small pen sketches of GoLightWeight, SpotTrove, DoEveryday, Great Whiskey Narrative, Seoul Rising and TypeLeague.">
+# Hi, I'm Taejun Oh
 
-I'm Taejun Oh, a software engineer in New York. I build products and developer tools across the web, iOS, Android and macOS.
+I build things I actually want to exist.
+
+I'm a software engineer in New York. I build products and developer tools across the web, iOS, Android and macOS.
 
 ## Apps
 
@@ -13,8 +15,6 @@ I'm Taejun Oh, a software engineer in New York. I build products and developer t
 **[Great Whiskey Narrative](https://taejunoh.com/projects/great-whiskey-narrative.html)** · I like whiskey, but a shelf of unfamiliar labels tells you almost nothing. Scan one with your camera and find out what it tastes like before you buy the bottle.
 
 **[TypeLeague](https://taejunoh.com/projects/typeleague.html)** · A typing test tells you how fast you are. I also wanted to know how my school, my company and my city rank, so one test counts for all of them.
-
-**[Seoul Rising](https://taejunoh.com/projects/seoul-rising.html)** · K-pop trends from Korean sources, in an iOS widget for US fans.
 
 ## Tools for coding agents
 
