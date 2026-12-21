@@ -2,30 +2,40 @@
 
 I build things I actually want to exist.
 
-I'm a software engineer in New York, with three apps on the App Store and Google Play. Mostly TypeScript, React Native, Swift and Rust.
+I'm a software engineer in New York. I build products and developer tools across the web, iOS, Android and macOS.
 
 ## Apps
 
-- **[GoLightWeight](https://taejunoh.com/projects/golightweight.html)** · log your lifts with no signal, sync later ([App Store](https://apps.apple.com/app/id6781628893), [Google Play](https://play.google.com/store/apps/details?id=com.golightweight.app))
-- **[SpotTrove](https://taejunoh.com/projects/spottrove.html)** · where you can park in New York, and until when ([App Store](https://apps.apple.com/app/id6764669814), [Google Play](https://play.google.com/store/apps/details?id=com.spottrove.app))
-- **[DoEveryday](https://taejunoh.com/projects/doeveryday.html)** · a calm habit tracker, one tap a day ([App Store](https://apps.apple.com/app/id6762887548), [Google Play](https://play.google.com/store/apps/details?id=app.doeveryday))
-- **[Great Whiskey Narrative](https://taejunoh.com/projects/great-whiskey-narrative.html)** · scan a label, get to know the bottle
-- **[Seoul Rising](https://taejunoh.com/projects/seoul-rising.html)** · K-pop trends from Korean sources in an iOS widget
-- **[TypeLeague](https://taejunoh.com/projects/typeleague.html)** · one typing test, global and local leaderboards
+**[GoLightWeight](https://taejunoh.com/projects/golightweight.html)** · My alarm goes off at 4:20 a.m. and I'm at the gym by 5:00. I tried a lot of fitness apps and none of them felt like mine, so I built one. It works without a signal. [App Store](https://apps.apple.com/app/id6781628893) · [Google Play](https://play.google.com/store/apps/details?id=com.golightweight.app)
+
+**[SpotTrove](https://taejunoh.com/projects/spottrove.html)** · I don't drive, but every friend who does complains about reading parking signs. SpotTrove puts New York's rules on a map instead of a pole. [App Store](https://apps.apple.com/app/id6764669814) · [Google Play](https://play.google.com/store/apps/details?id=com.spottrove.app)
+
+**[DoEveryday](https://taejunoh.com/projects/doeveryday.html)** · I like having a routine and wanted a calm place to log it. One tap a day. [App Store](https://apps.apple.com/app/id6762887548) · [Google Play](https://play.google.com/store/apps/details?id=app.doeveryday) · [Web](https://doeveryday.app)
+
+**[Great Whiskey Narrative](https://taejunoh.com/projects/great-whiskey-narrative.html)** · I like whiskey, but a shelf of unfamiliar labels tells you almost nothing. Scan one with your camera and find out what it tastes like before you buy the bottle.
+
+**[TypeLeague](https://taejunoh.com/projects/typeleague.html)** · A typing test tells you how fast you are. I also wanted to know how my school, my company and my city rank, so one test counts for all of them.
 
 ## Tools for coding agents
 
-- **[Needlbar](https://github.com/taejunoh/needlbar)** · your AI coding quota in the macOS menu bar
-- **[agent-usage-reserve](https://github.com/taejunoh/agent-usage-reserve)** · save some of your plan for scheduled tasks
-- **[coding-session-retro](https://github.com/taejunoh/coding-session-retro)** · find out what your agent actually verified
-- **[parallel-mobile-testing](https://github.com/taejunoh/parallel-mobile-testing)** · test iOS and Android at the same time
-- **[repo-release-prep](https://github.com/taejunoh/repo-release-prep)** · check a repo before you share it
+**[Needlbar](https://github.com/taejunoh/needlbar)** · Tells me what my coding tools are using, from the macOS menu bar.
+
+**[coding-session-retro](https://github.com/taejunoh/coding-session-retro)** · What did your coding agent actually verify? Review the session and find the gaps in testing.
+
+**[repo-release-prep](https://github.com/taejunoh/repo-release-prep)** · Rehearse a release on a clean copy of your repo before anyone else tries it.
+
+**[parallel-mobile-testing](https://github.com/taejunoh/parallel-mobile-testing)** · Run iPhone and Android UI tests side by side.
+
+**[agent-usage-reserve](https://github.com/taejunoh/agent-usage-reserve)** · Asks Codex and Claude to stop early, so scheduled tasks still have quota.
 
 ## More open source
 
-- **[JobTracker](https://github.com/taejunoh/easy-job-application-tracker)** · track job applications in your browser, no account
-- **[Security Scan Hub](https://github.com/taejunoh/security-scan-hub)** · seven security tools, one inbox
+**[JobTracker](https://github.com/taejunoh/easy-job-application-tracker)** · Track applications, interviews and follow-ups in your browser. No account, nothing to install.
 
-## Connect
+**[Security Scan Hub](https://github.com/taejunoh/security-scan-hub)** · Run seven security tools on a project and review the results in one place.
+
+---
+
+Away from the keyboard, I like basketball, jazz and museums.
 
 [Website](https://taejunoh.com/) · [All projects](https://taejunoh.com/projects.html) · [X](https://x.com/taejunoh_) · [LinkedIn](https://www.linkedin.com/in/taejunoh)
