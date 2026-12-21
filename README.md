@@ -1,31 +1,41 @@
-# Hi, I'm Taejun Oh
+<img src="assets/header.svg?v=1" width="100%" alt="Handwritten on notebook paper: I build things I actually want to exist. Below it, small pen sketches of GoLightWeight, SpotTrove, DoEveryday, Great Whiskey Narrative, Seoul Rising and TypeLeague.">
 
-I build things I actually want to exist.
-
-I'm a software engineer in New York, with three apps on the App Store and Google Play. Mostly TypeScript, React Native, Swift and Rust.
+I'm Taejun Oh, a software engineer in New York. Most of these started with something that bugged me or a friend.
 
 ## Apps
 
-- **[GoLightWeight](https://taejunoh.com/projects/golightweight.html)** · log your lifts with no signal, sync later ([App Store](https://apps.apple.com/app/id6781628893), [Google Play](https://play.google.com/store/apps/details?id=com.golightweight.app))
-- **[SpotTrove](https://taejunoh.com/projects/spottrove.html)** · where you can park in New York, and until when ([App Store](https://apps.apple.com/app/id6764669814), [Google Play](https://play.google.com/store/apps/details?id=com.spottrove.app))
-- **[DoEveryday](https://taejunoh.com/projects/doeveryday.html)** · a calm habit tracker, one tap a day ([App Store](https://apps.apple.com/app/id6762887548), [Google Play](https://play.google.com/store/apps/details?id=app.doeveryday))
-- **[Great Whiskey Narrative](https://taejunoh.com/projects/great-whiskey-narrative.html)** · scan a label, get to know the bottle
-- **[Seoul Rising](https://taejunoh.com/projects/seoul-rising.html)** · K-pop trends from Korean sources in an iOS widget
-- **[TypeLeague](https://taejunoh.com/projects/typeleague.html)** · one typing test, global and local leaderboards
+**[GoLightWeight](https://taejunoh.com/projects/golightweight.html)** · My alarm goes off at 4:20 a.m. and I'm at the gym by 5:00. I tried a lot of fitness apps and none of them felt like mine, so I built one. It works without a signal. [App Store](https://apps.apple.com/app/id6781628893) · [Google Play](https://play.google.com/store/apps/details?id=com.golightweight.app)
+
+**[SpotTrove](https://taejunoh.com/projects/spottrove.html)** · I don't drive, but every friend who does complains about reading parking signs. SpotTrove puts New York's rules on a map instead of a pole. [App Store](https://apps.apple.com/app/id6764669814) · [Google Play](https://play.google.com/store/apps/details?id=com.spottrove.app)
+
+**[DoEveryday](https://taejunoh.com/projects/doeveryday.html)** · I like having a routine and wanted a calm place to log it. One tap a day. [App Store](https://apps.apple.com/app/id6762887548) · [Google Play](https://play.google.com/store/apps/details?id=app.doeveryday) · [Web](https://doeveryday.app)
+
+**[Great Whiskey Narrative](https://taejunoh.com/projects/great-whiskey-narrative.html)** · I like whiskey, but a shelf of unfamiliar labels tells you almost nothing. This reads the label before you buy the bottle.
+
+**[TypeLeague](https://taejunoh.com/projects/typeleague.html)** · A typing test tells you how fast you are. I also wanted to know how fast my school, my company and my city are.
+
+**[Seoul Rising](https://taejunoh.com/projects/seoul-rising.html)** · K-pop trends from Korean sources, in an iOS widget for US fans.
 
 ## Tools for coding agents
 
-- **[Needlbar](https://github.com/taejunoh/needlbar)** · your AI coding quota in the macOS menu bar
-- **[agent-usage-reserve](https://github.com/taejunoh/agent-usage-reserve)** · save some of your plan for scheduled tasks
-- **[coding-session-retro](https://github.com/taejunoh/coding-session-retro)** · find out what your agent actually verified
-- **[parallel-mobile-testing](https://github.com/taejunoh/parallel-mobile-testing)** · test iOS and Android at the same time
-- **[repo-release-prep](https://github.com/taejunoh/repo-release-prep)** · check a repo before you share it
+**[Needlbar](https://github.com/taejunoh/needlbar)** · How much AI coding quota do you have left? It's in the macOS menu bar.
+
+**[coding-session-retro](https://github.com/taejunoh/coding-session-retro)** · What did your coding agent actually verify?
+
+**[repo-release-prep](https://github.com/taejunoh/repo-release-prep)** · Can a new contributor run your project?
+
+**[parallel-mobile-testing](https://github.com/taejunoh/parallel-mobile-testing)** · Does your app still work on iPhone and Android, at the same time?
+
+**[agent-usage-reserve](https://github.com/taejunoh/agent-usage-reserve)** · Will your scheduled tasks have any quota left to run?
 
 ## More open source
 
-- **[JobTracker](https://github.com/taejunoh/easy-job-application-tracker)** · track job applications in your browser, no account
-- **[Security Scan Hub](https://github.com/taejunoh/security-scan-hub)** · seven security tools, one inbox
+**[JobTracker](https://github.com/taejunoh/easy-job-application-tracker)** · Track applications, interviews and follow-ups in your browser. No account, nothing to install.
 
-## Connect
+**[Security Scan Hub](https://github.com/taejunoh/security-scan-hub)** · Seven security tools, one place to review the results.
+
+---
+
+Away from the keyboard, I like basketball, jazz and museums.
 
 [Website](https://taejunoh.com/) · [All projects](https://taejunoh.com/projects.html) · [X](https://x.com/taejunoh_) · [LinkedIn](https://www.linkedin.com/in/taejunoh)
