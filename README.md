@@ -18,6 +18,8 @@ I'm a software engineer in New York. I build products and developer tools across
 
 ## Tools for coding agents
 
+**[RepoFinch](https://repofinch.com/)** · Find skills for your coding agent, and see which ones are catching on.
+
 **[ToMeMyBots](https://github.com/taejunoh/tomemybots)** · Ten roles, one direct chat. Give one agent a goal and it brings in only the roles it needs.
 
 **[Needlbar](https://github.com/taejunoh/needlbar)** · Tells me what my coding tools are using, from the macOS menu bar.
