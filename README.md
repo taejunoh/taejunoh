@@ -28,6 +28,8 @@ I'm a software engineer in New York. I build products and developer tools across
 
 **[repo-release-prep](https://github.com/taejunoh/repo-release-prep)** · Rehearse a release on a clean copy of your repo before anyone else tries it.
 
+**[app-closeout](https://github.com/taejunoh/app-closeout)** · Stopping a project? It leaves one page that shows what's done, what's half-done and where to pick it up.
+
 **[parallel-mobile-testing](https://github.com/taejunoh/parallel-mobile-testing)** · Run iPhone and Android UI tests side by side.
 
 **[agent-usage-reserve](https://github.com/taejunoh/agent-usage-reserve)** · Asks Codex and Claude to stop early, so scheduled tasks still have quota.
