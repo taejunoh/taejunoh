@@ -12,6 +12,8 @@ I'm a software engineer in New York. I build products and developer tools across
 
 **[DoEveryday](https://taejunoh.com/projects/doeveryday.html)** · I like having a routine and wanted a calm place to log it. One tap a day. [App Store](https://apps.apple.com/app/id6762887548) · [Google Play](https://play.google.com/store/apps/details?id=app.doeveryday) · [Web](https://doeveryday.app)
 
+**[Seoul Rising](https://taejunoh.com/projects/seoul-rising.html)** · Shows which K-pop artists are rising in Korea, in an iPhone app and a home-screen widget. [App Store](https://apps.apple.com/app/id6822836898)
+
 **[Great Whiskey Narrative](https://taejunoh.com/projects/great-whiskey-narrative.html)** · I like whiskey, but a shelf of unfamiliar labels tells you almost nothing. Scan one with your camera and find out what it tastes like before you buy the bottle.
 
 **[TypeLeague](https://taejunoh.com/projects/typeleague.html)** · A typing test tells you how fast you are. I also wanted to know how my school, my company and my city rank, so one test counts for all of them.
