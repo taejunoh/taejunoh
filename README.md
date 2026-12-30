@@ -6,7 +6,7 @@ I'm a software engineer in New York. I build products and developer tools across
 
 ## Apps
 
-**[GoLightWeight](https://taejunoh.com/projects/golightweight.html)** · My alarm goes off at 4:20 a.m. and I'm at the gym by 5:00. I tried a lot of fitness apps and none of them felt like mine, so I built one. It works without a signal. [App Store](https://apps.apple.com/app/id6781628893) · [Google Play](https://play.google.com/store/apps/details?id=com.golightweight.app)
+**[GoLightWeight](https://taejunoh.com/projects/golightweight.html)** · I tried a lot of fitness apps and none of them felt like mine, so I built one. It works without a signal. [App Store](https://apps.apple.com/app/id6781628893) · [Google Play](https://play.google.com/store/apps/details?id=com.golightweight.app)
 
 **[SpotTrove](https://taejunoh.com/projects/spottrove.html)** · I don't drive, but every friend who does complains about reading parking signs. SpotTrove puts New York's rules on a map instead of a pole. [App Store](https://apps.apple.com/app/id6764669814) · [Google Play](https://play.google.com/store/apps/details?id=com.spottrove.app)
 
