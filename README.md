@@ -16,7 +16,7 @@ I'm a software engineer in New York. I build products and developer tools across
 
 **[Great Whiskey Narrative](https://taejunoh.com/projects/great-whiskey-narrative.html)** · I like whiskey, but a shelf of unfamiliar labels tells you almost nothing. Scan one with your camera and find out what it tastes like before you buy the bottle.
 
-**[TypeLeague](https://taejunoh.com/projects/typeleague.html)** · A typing test tells you how fast you are. I also wanted to know how my school, my company and my city rank, so one test counts for all of them.
+**[TypeLeague](https://taejunoh.com/projects/typeleague.html)** · A typing test tells you how fast you are. I also wanted to know how my school, my company and my city rank, so one test counts for all of them. [Play TypeLeague](https://typeleague.gg/)
 
 ## Tools for coding agents
 
