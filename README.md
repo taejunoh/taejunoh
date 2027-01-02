@@ -18,6 +18,8 @@ I'm a software engineer in New York. I build products and developer tools across
 
 **[TypeLeague](https://taejunoh.com/projects/typeleague.html)** · A typing test tells you how fast you are. I also wanted to know how my school, my company and my city rank, so one test counts for all of them. [Play TypeLeague](https://typeleague.gg/)
 
+**[Why They Stall](https://whytheystall.taejunoh.com/)** · Ten common interface problems. Change the cause and watch what happens. [Source](https://github.com/taejunoh/why-they-stall)
+
 ## Tools for coding agents
 
 **[RepoFinch](https://repofinch.com/)** · Find skills for your coding agent, and see which ones are catching on.
